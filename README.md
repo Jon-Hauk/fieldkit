@@ -27,7 +27,7 @@ Each finding states its visibility and interpretation limits.
 ## Quick start
 
 ```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File .\Invoke-FieldKit.ps1 -ClientName "Northgate Dental"
+powershell -NoProfile -ExecutionPolicy Bypass -File .\Invoke-FieldKit.ps1 -ClientName "Example Dental Clinic"
 ```
 
 Two files land in `reports\`: an HTML report to send the client, and a

@@ -49,7 +49,7 @@
     .\Invoke-FieldKit.ps1
 
 .EXAMPLE
-    .\Invoke-FieldKit.ps1 -ClientName 'Northgate Dental' -ReportPath D:\engagements
+    .\Invoke-FieldKit.ps1 -ClientName 'Example Dental Clinic' -ReportPath D:\engagements
 
 .EXAMPLE
     powershell -NoProfile -ExecutionPolicy Bypass -File .\Invoke-FieldKit.ps1

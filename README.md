@@ -1,16 +1,16 @@
 # fieldkit
 
-[VERIFIED] Read-only Windows and Linux diagnostics for client engagements
+Read-only Windows and Linux diagnostics for troubleshooting
 (Linux validation command and date below). Run one command on an
-unfamiliar machine, hand the client one report.
+unfamiliar machine and get one report.
 
 Windows: 42 checks across system inventory, network fault isolation and a
 security baseline, in Windows PowerShell 5.1 with no dependencies. Linux: the
 same contract in standard-library Python 3.8+. Nothing is installed on the
 target machine and nothing on it is modified.
 
-Built for freelance and MSP work: arrive, establish ground truth, leave a
-document that justifies the invoice.
+Built for troubleshooting unfamiliar machines: arrive, establish ground
+truth, and leave a clear written report of what was found.
 
 [VERIFIED] The [Linux implementation](linux/README.md) provides a standard-library
 Python runner, private HTML/Markdown reports and 19 findings covering all 15
